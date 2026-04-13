@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h2>My Portfolio</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <img src="https://via.placeholder.com/150" alt="Profile" class="profile-img">
+    <h1>Hello, I'm  Keshetti Srivani</h1>
+    <p>Aspiring Web Developer</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a passionate developer learning web development. I love building websites and improving my skills.</p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="features">
+    <div class="box">
+        <h3>HTML</h3>
+        <p>Structure of web pages</p>
+    </div>
+    <div class="box">
+        <h3>CSS</h3>
+        <p>Styling and layout design</p>
+    </div>
+    <div class="box">
+        <h3>JavaScript</h3>
+        <p>Basic interactivity</p>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="features">
+        <div class="box">
+            <h3>Portfolio Website</h3>
+            <p>My personal portfolio project</p>
+        </div>
+        <div class="box">
+            <h3>Ambulance Booking System</h3>
+            <p>Emergency booking system project</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Email: your@email.com</p>
+    <p>Phone: 1234567890</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
